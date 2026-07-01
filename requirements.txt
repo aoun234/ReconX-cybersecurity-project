@@ -1,0 +1,46 @@
+# ReconX - Requirements
+# Python 3.12+
+
+# GUI Framework
+PySide6>=6.7.0
+
+# Async HTTP
+aiohttp>=3.9.5
+aiofiles>=23.2.1
+
+# DNS
+dnspython>=2.6.1
+
+# Screenshots
+playwright>=1.44.0
+
+# WHOIS
+python-whois>=0.9.4
+ipwhois>=1.3.0
+
+# SSL
+pyOpenSSL>=24.1.0
+cryptography>=42.0.0
+
+# Data & Exports
+pandas>=2.2.2
+jinja2>=3.1.4
+openpyxl>=3.1.4
+
+# Utilities
+rich>=13.7.1
+click>=8.1.7
+pydantic>=2.7.4
+mmh3>=4.1.0
+beautifulsoup4>=4.12.3
+lxml>=5.2.2
+tldextract>=5.1.2
+python-dotenv>=1.0.1
+
+# Charting (embedded in GUI)
+pyqtgraph>=0.13.7
+
+# Testing
+pytest>=8.2.2
+pytest-asyncio>=0.23.7
+pytest-qt>=4.4.0
